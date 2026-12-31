@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-01-01",
+  "ranks": [
+    {
+      "rank": "Scout",
+      "count": 4
+    },
+    {
+      "rank": "Tenderfoot",
+      "count": 3
+    },
+    {
+      "rank": "Second Class",
+      "count": 3
+    },
+    {
+      "rank": "First Class",
+      "count": 2
+    },
+    {
+      "rank": "Star",
+      "count": 2
+    },
+    {
+      "rank": "Life",
+      "count": 1
+    }
+  ]
+}

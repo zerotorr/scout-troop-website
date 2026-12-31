@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-01-01",
+  "source": "sample-data",
+  "sessions": [
+    {
+      "title": "Sample First Aid Skills Session",
+      "date": "2026-02-10",
+      "requirements": [
+        "Tenderfoot 4a",
+        "Second Class 6a"
+      ]
+    }
+  ]
+}

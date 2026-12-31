@@ -1,0 +1,15 @@
+{
+  "as_of": "2026-01-01",
+  "badges": [
+    {
+      "name": "Camping",
+      "completed": 5,
+      "in_progress": 4
+    },
+    {
+      "name": "First Aid",
+      "completed": 6,
+      "in_progress": 3
+    }
+  ]
+}

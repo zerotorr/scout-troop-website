@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-01-01",
+  "counselors": [
+    {
+      "name": "Sample Counselor A",
+      "badges": [
+        "Camping",
+        "First Aid"
+      ]
+    },
+    {
+      "name": "Sample Counselor B",
+      "badges": [
+        "Cooking",
+        "Hiking"
+      ]
+    }
+  ]
+}

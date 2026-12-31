@@ -1,0 +1,35 @@
+{
+ "id": "/scouts/",
+ "name": "Troop 456 Scout Portal",
+ "short_name": "T456 Scouts",
+ "start_url": "/scouts/?source=pwa",
+ "scope": "/scouts/",
+ "display": "standalone",
+ "theme_color": "#8c1d18",
+ "background_color": "#c8102e",
+ "icons": [
+  {
+   "src": "/scouts/app/static/pwa/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/scouts/app/static/pwa/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/scouts/app/static/pwa/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/scouts/app/static/pwa/apple-touch-icon-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

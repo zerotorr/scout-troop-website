@@ -1,0 +1,52 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.p8
+*.mobileprovision
+*.keystore
+*.jks
+secrets/
+credentials*.json
+*service-account*.json
+GoogleService-Info.plist
+google-services.json
+
+# Data & exports (never commit real unit rosters or advancement data)
+data/*.csv
+data/*.xlsx
+data/*.db
+data/*.sqlite*
+uploads/
+backups/
+*.bak
+*.bak-*
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Expo / iOS / Android
+node_modules/
+.expo/
+dist/
+build/
+ios/Pods/
+ios/build/
+ios/.xcode.env.local
+ios/**/xcuserdata/
+*.xcuserstate
+android/build/
+android/app/build/
+android/.gradle/
+
+# OS
+.DS_Store
+._*
